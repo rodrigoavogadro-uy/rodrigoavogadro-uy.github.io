@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Portfolio personal de Rodrigo Avogadro, Software Developer.">
+    <meta name="author" content="Rodrigo Avogadro">
+
+    <!-- Open Graph (previews en redes sociales) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rodrigo Avogadro | Software Developer">
+    <meta property="og:description"
+        content="Portfolio personal de Rodrigo Avogadro, estudiante de Analista en Tecnologías de la Información. Proyectos en C#, ASP.NET Core y desarrollo web.">
+    <meta property="og:image" content="https://rodrigoavogadro-uy.github.io/assets/images/MiMagen.jpeg">
+    <meta property="og:url" content="https://rodrigoavogadro-uy.github.io">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%233b82f6%22/><text x=%2250%22 y=%2268%22 font-size=%2244%22 font-family=%22Arial, sans-serif%22 font-weight=%22bold%22 fill=%22white%22 text-anchor=%22middle%22>RA</text></svg>">
+
+    <title>Rodrigo Avogadro | Software Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Sistema de idiomas -->
+    <script defer src="js/i18n.js"></script>
+    <script defer src="js/lightbox.js"></script>
+    <script defer src="js/mobile-menu.js"></script>
+
+    <!-- ICONOS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c65d7c8819174790bdf27719aae0b0a1"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <div class="container navbar-container">
+
+            <a href="#inicio" class="logo">
+                RA<span>.</span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+                <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
+                <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+                <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+            </nav>
+
+            <div class="nav-actions">
+
+                <!-- Selector de idioma -->
+
+                <div class="language-switch">
+
+                    <div class="language-slider"></div>
+
+                    <button class="lang active" aria-label="Español">
+                        <img src="https://flagcdn.com/w40/es.png" alt="Español" class="flag-icon">
+                    </button>
+
+                    <button class="lang" aria-label="English">
+                        <img src="https://flagcdn.com/w40/gb.png" alt="English" class="flag-icon">
+                    </button>
+
+                </div>
+
+                <!-- Descargar CV -->
+
+                <a href="assets/cv/Rodrigo_Avogadro_CV.pdf" class="nav-cv" id="cv-link-nav" download>
+                    <span data-i18n="cv.download">Descargar CV</span>
+
+                    <span>↓</span>
+
+                </a>
+
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             HERO
+        ========================== -->
+
+        <section id="inicio" class="hero">
+
+            <div class="hero-glow hero-glow-blue"></div>
+            <div class="hero-glow hero-glow-purple"></div>
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <p class="hero-label">
+                        <span class="hero-label-dash"></span>
+                        <span data-i18n="hero.label">FULLSTACK DEVELOPER</span>
+                    </p>
+
+                    <h1>
+                        Rodrigo<br>
+                        <span>Avogadro</span>
+                    </h1>
+
+                    <p class="hero-description" data-i18n="hero.description">
+                        Estudiante de Analista en Tecnologías de la Información
+                        orientado al desarrollo de software y aplicaciones web.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#proyectos" class="button button-primary">
+                            <span data-i18n="hero.viewProjects">Ver proyectos</span>
+                            <span>→</span>
+                        </a>
+
+                        <a href="assets/cv/Rodrigo_Avogadro_CV.pdf" class="button button-download" id="cv-link-hero"
+                            download>
+                            <span data-i18n="cv.download">Descargar CV</span>
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+
+                                <path d="M12 3v12"></path>
+                                <path d="m7 10 5 5 5-5"></path>
+                                <path d="M5 21h14"></path>
+
+                            </svg>
+
+                        </a>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- FOTO -->
+
+                <div class="hero-image-container">
+
+                    <div class="image-glow"></div>
+
+                    <div class="hero-image">
+                        <img src="assets/images/MiMagen.jpeg" alt="Foto de Rodrigo Avogadro">
+                    </div>
+
+                    <div class="image-decoration image-decoration-one"></div>
+                    <div class="image-decoration image-decoration-two"></div>
+
+                </div>
+
+            </div>
+
+            <div class="scroll-indicator">
+                <div class="mouse-icon">
+                    <div class="mouse-wheel"></div>
+                </div>
+                <span class="scroll-chevron">⌄</span>
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SOBRE MÍ
+        ========================== -->
+
+        <section id="sobre-mi" class="section about-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-number">01</span>
+
+                    <div>
+                        <p class="section-label" data-i18n="about.label">CONOCEME</p>
+                        <h2 data-i18n="about.heading">Sobre mí</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="about-container">
+
+                    <!-- QUIÉN SOY -->
+
+                    <article class="about-card">
+
+                        <h3 data-i18n="about.whoTitle">¿Quién soy?</h3>
+
+                        <p data-i18n="about.whoText">
+                            Soy Rodrigo Avogadro, estudiante de segundo año de Analista en Tecnologías de la
+                            Información en la Universidad ORT, Uruguay. Desde temprana edad me ha fascinado la
+                            tecnología
+                            y cómo puede transformar la forma en que vivimos y trabajamos.
+                        </p>
+
+                    </article>
+
+
+                    <!-- A QUÉ ME DEDICO -->
+
+                    <article class="about-card">
+
+
+                        <h3 data-i18n="about.doTitle">¿A qué me dedico?</h3>
+
+                        <p data-i18n="about.doText">
+                            Actualmente me encuentro enfocado en mi formación académica como Analista en TI,
+                            profundizando en programación
+                            orientada a objetos con C# sobre .NET, bases de datos SQL, y fundamentos de desarrollo web
+                            con HTML, CSS y JavaScript. Trabajo en proyectos
+                            académicos y personales para aplicar lo aprendido y seguir desarrollando mis habilidades
+                            técnicas.
+                        </p>
+
+                    </article>
+
+
+                    <!-- QUÉ PUEDO HACER -->
+
+                    <article class="about-card">
+
+
+                        <h3 data-i18n="about.canTitle">¿Qué puedo hacer?</h3>
+
+                        <ul class="skills-checklist">
+
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span data-i18n="about.skill1">Desarrollo de aplicaciones con C# y .NET</span>
+                            </li>
+
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span data-i18n="about.skill2">Desarrollo Frontend con HTML, CSS y JavaScript</span>
+                            </li>
+
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span data-i18n="about.skill3">Diseño y administración de bases de datos SQL
+                                    Server</span>
+                            </li>
+
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span data-i18n="about.skill4">Programación Orientada a Objetos (POO)</span>
+                            </li>
+
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span data-i18n="about.skill5">Control de versiones con Git y GitHub</span>
+                            </li>
+
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span data-i18n="about.skill6">Análisis y resolución de problemas mediante lógica de
+                                    programación</span>
+                            </li>
+
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span data-i18n="about.skill7">Arquitectura Web y comunicación Cliente–Servidor</span>
+                            </li>
+
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span data-i18n="about.skill8">Aprendizaje continuo y rápida adaptación a nuevas
+                                    tecnologías</span>
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             HABILIDADES
+        ========================== -->
+
+        <section id="habilidades" class="section skills-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-number">02</span>
+
+                    <div>
+                        <p class="section-label" data-i18n="skills.label">MI STACK</p>
+                        <h2 data-i18n="skills.heading">Habilidades</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="skills-grid">
+
+                    <!-- TECNOLOGÍAS -->
+
+                    <div class="skills-category">
+
+                        <div class="skills-category-header">
+
+                            <span class="skills-icon">&lt;/&gt;</span>
+
+                            <div>
+                                <p>01</p>
+                                <h3 data-i18n="skills.tech">Tecnologías</h3>
+                            </div>
+
+                        </div>
+
+                        <div class="skills-list">
+
+                            <div class="skill">
+                                <i class="devicon-csharp-plain colored skill-icon"></i>
+                                <span>C#</span>
+                                <small>Programming</small>
+                            </div>
+
+                            <div class="skill">
+                                <i class="devicon-dotnetcore-plain colored skill-icon"></i>
+                                <span>ASP.NET</span>
+                                <small>Backend</small>
+                            </div>
+
+                            <div class="skill">
+                                <i class="devicon-javascript-plain colored skill-icon"></i>
+                                <span>JavaScript</span>
+                                <small>Programming</small>
+                            </div>
+
+                            <div class="skill">
+                                <i class="devicon-html5-plain colored skill-icon"></i>
+                                <span>HTML5</span>
+                                <small>Frontend</small>
+                            </div>
+
+                            <div class="skill">
+                                <i class="devicon-css3-plain colored skill-icon"></i>
+                                <span>CSS3</span>
+                                <small>Frontend</small>
+                            </div>
+
+                            <div class="skill">
+                                <i class="devicon-microsoftsqlserver-plain colored skill-icon"></i>
+                                <span>SQL</span>
+                                <small>Query Language</small>
+                            </div>
+
+                            <div class="skill">
+                                <i class="devicon-microsoftsqlserver-plain colored skill-icon"></i>
+                                <span>SQL Server</span>
+                                <small>Database</small>
+                            </div>
+
+                            <div class="skill">
+                                <i class="devicon-bootstrap-plain colored skill-icon"></i>
+                                <span>Bootstrap</span>
+                                <small>UI Framework</small>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- HERRAMIENTAS -->
+
+                    <div class="skills-category">
+
+                        <div class="skills-category-header">
+
+                            <span class="skills-icon">⚙</span>
+
+                            <div>
+                                <p>02</p>
+                                <h3 data-i18n="skills.tools">Herramientas</h3>
+                            </div>
+
+                        </div>
+
+                        <div class="skills-list">
+
+                            <div class="skill">
+                                <i class="devicon-git-plain colored skill-icon"></i>
+                                <span>Git</span>
+                                <small>Version Control</small>
+                            </div>
+
+                            <div class="skill">
+                                <i class="devicon-github-original skill-icon skill-icon-github"></i>
+                                <span>GitHub</span>
+                                <small>Repositories</small>
+                            </div>
+
+                            <div class="skill">
+                                <i class="devicon-vscode-plain colored skill-icon"></i>
+                                <span>Visual Studio Code</span>
+                                <small>IDE</small>
+                            </div>
+
+                            <div class="skill">
+                                <i class="devicon-visualstudio-plain colored skill-icon"></i>
+                                <span>Visual Studio</span>
+                                <small>IDE</small>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PROYECTOS
+        ========================== -->
+
+        <section id="proyectos" class="section projects-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-number">03</span>
+
+                    <div>
+                        <p class="section-label" data-i18n="projects.label">MI TRABAJO</p>
+                        <h2 data-i18n="projects.heading">Proyectos</h2>
+                    </div>
+
+                </div>
+
+
+                <p class="section-introduction" data-i18n="projects.intro">
+                    Una selección de proyectos académicos y personales donde
+                    aplico mis conocimientos de programación, desarrollo web
+                    y bases de datos.
+                </p>
+
+
+                <div class="projects-grid">
+
+                    <!-- PROYECTO 01 -->
+
+                    <article class="project-card">
+
+                        <div class="project-image">
+                            <img src="assets/images/agencia-viajes.jpeg"
+                                alt="Sistema de gestión para agencia de viajes">
+
+                            <button class="expand-btn"
+                                onclick="openLightbox('assets/images/agencia-viajes.jpeg', 'Sistema de gestión para agencia de viajes')"
+                                aria-label="Ampliar imagen">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                                </svg>
+                            </button>
+
+                            <span class="project-number">
+                                01
+                            </span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <p class="project-type" data-i18n="projects.type">
+                                PROYECTO ACADÉMICO
+                            </p>
+
+                            <h3 data-i18n="projects.p1.title">
+                                Agencia de Viajes
+                            </h3>
+
+                            <p data-i18n="projects.p1.description">
+                                Sistema de gestión con dos roles (administrador y cliente),
+                                manejo de destinos con control de cupos y estado, reservas
+                                con pago en dinero o millas, validación de tarjeta con
+                                algoritmo de Luhn e informe de ganancias.
+                            </p>
+
+                            <div class="project-technologies">
+
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/rodrigoavogadro-uy/agencia-viajes" target="_blank"
+                                    rel="noopener" class="project-btn project-btn-github">
+                                    <i class="devicon-github-original"></i>
+                                    GitHub
+                                </a>
+
+                                <a href="https://rodrigoavogadro-uy.github.io/agencia-viajes/" target="_blank"
+                                    rel="noopener" class="project-btn project-btn-visit">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                                        <path
+                                            d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                        </path>
+                                    </svg>
+                                    <span data-i18n="projects.visit">Visitar</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROYECTO 02 -->
+
+                    <article class="project-card">
+
+                        <div class="project-image">
+                            <img src="assets/images/gestion-gastos.jpg" alt="Sistema de Gestión de Gastos">
+
+                            <button class="expand-btn"
+                                onclick="openLightbox('assets/images/gestion-gastos.jpg', 'Sistema de Gestión de Gastos')"
+                                aria-label="Ampliar imagen">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                                </svg>
+                            </button>
+
+                            <span class="project-number">
+                                02
+                            </span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <p class="project-type" data-i18n="projects.type">
+                                PROYECTO ACADÉMICO
+                            </p>
+
+                            <h3 data-i18n="projects.p2.title">
+                                Gestión de Gastos Empresariales
+                            </h3>
+
+                            <p data-i18n="projects.p2.description">
+                                Sistema con roles de Gerente y Empleado, pagos únicos y recurrentes,
+                                autorización por rol y arquitectura en capas (Dominio / Web).
+                                Incluye una app de consola que reutiliza la misma lógica de negocio.
+                            </p>
+
+                            <div class="project-technologies">
+
+                                <span>C#</span>
+                                <span>ASP.NET Core MVC</span>
+                                <span>.NET 8</span>
+
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/rodrigoavogadro-uy/gestion-gastos" target="_blank"
+                                    rel="noopener" class="project-btn project-btn-github">
+                                    <i class="devicon-github-original"></i>
+                                    GitHub
+                                </a>
+
+                                <span class="project-btn project-btn-disabled"
+                                    title="Cloná el repositorio y corré el proyecto localmente para probarlo — ver instrucciones en el README">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                                        <path
+                                            d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                        </path>
+                                    </svg>
+                                    <span data-i18n="projects.noDemo">Sin demo</span>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROYECTO 03 -->
+
+                    <article class="project-card">
+
+                        <div class="project-image">
+                            <div class="project-image project-image-placeholder">
+
+                                <div class="placeholder-content">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path
+                                            d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                                        </path>
+                                    </svg>
+                                    <p data-i18n="projects.wip.title">Proyecto en desarrollo</p>
+                                    <span data-i18n="projects.wip.subtitle">Actualizando pronto</span>
+                                </div>
+
+                                <span class="project-number">
+                                    02
+                                </span>
+
+                            </div>
+
+                            <div class="project-content">
+
+                                <p class="project-type" data-i18n="projects.type">
+                                    PROYECTO ACADÉMICO
+                                </p>
+
+                                <h3>
+                                    Proyecto académico
+                                </h3>
+
+                                <p>
+                                    Descripción breve del proyecto, sus objetivos
+                                    y las funcionalidades principales.
+                                </p>
+
+                                <div class="project-technologies">
+
+                                    <span>JavaScript</span>
+                                    <span>HTML</span>
+                                    <span>CSS</span>
+
+                                </div>
+
+                                <div class="project-links">
+
+                                    <a href="#" target="_blank" rel="noopener" class="project-btn project-btn-github">
+                                        <i class="devicon-github-original"></i>
+                                        GitHub
+                                    </a>
+
+                                    <a href="#" target="_blank" rel="noopener" class="project-btn project-btn-visit">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                                            <path
+                                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                            </path>
+                                        </svg>
+                                        Visitar
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTACTO
+        ========================== -->
+
+        <section id="contacto" class="section contact-section">
+
+            <div class="contact-glow"></div>
+
+            <div class="container contact-container">
+
+                <div class="contact-content">
+
+                    <span class="section-number">04</span>
+
+                    <p class="section-label" data-i18n="contact.label">
+                        CONTACTO
+                    </p>
+
+                    <h2 data-i18n="contact.heading">
+                        ¿Hablamos?
+                    </h2>
+
+                    <p data-i18n="contact.text">
+                        Estoy abierto a nuevas oportunidades, proyectos y
+                        desafíos profesionales donde pueda seguir creciendo
+                        y aportar mis conocimientos.
+                    </p>
+
+                    <a href="mailto:tuemail@email.com" class="button button-primary">
+                        <span data-i18n="contact.sendEmail">Enviar un email</span>
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+
+                <div class="contact-links">
+
+                    <a href="https://github.com/rodrigoavogadro-uy" target="_blank" class="contact-link">
+
+                        <span>GitHub</span>
+
+                        <span>↗</span>
+
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/rodrigo-avogadro-2b933721b/" target="_blank"
+                        class="contact-link">
+
+                        <span>LinkedIn</span>
+
+                        <span>↗</span>
+
+                    </a>
+
+                    <a href="mailto:rodriavogadro@gmail.com" class="contact-link">
+
+                        <span>Email</span>
+
+                        <span>↗</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <p>
+                © 2026 Rodrigo Avogadro
+            </p>
+
+            <p data-i18n="footer.madeBy">
+                Diseñado y desarrollado por mí.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Lightbox para ampliar imágenes de proyectos -->
+    <div class="image-lightbox" id="imageLightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+        <img src="" alt="" id="lightboxImg">
+    </div>
+
+</body>
+
+</html>
