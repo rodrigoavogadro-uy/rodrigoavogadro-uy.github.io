@@ -115,7 +115,7 @@ const translations = {
 // Rutas del CV según el idioma
 const cvPaths = {
     es: "assets/cv/Rodrigo_Avogadro_CV.pdf",
-    en: "assets/cv/Rodrigo_Avogadro_resume.pdf"
+    en: "assets/cv/Rodrigo_Avogadro_Resume.pdf"
 };
 
 let currentLang = "es";
